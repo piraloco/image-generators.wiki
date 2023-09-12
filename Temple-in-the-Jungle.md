@@ -6,16 +6,13 @@
 # Models
 
 ## Stable Diffusion XL
-![image](https://github.com/piraloco/image-generators/assets/63376112/db835395-6f36-4309-97a1-9b39be47abb4)
+<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/db835395-6f36-4309-97a1-9b39be47abb4>
 
-## MidJourney v4
-<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/2be163c0-5a4f-4507-a6d5-cd3a21367ab8>
-<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/02b50f83-3a74-4720-853d-e67703647d86>
+## Midjourney v4.0
+<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/0fb6c842-9d02-4d6b-9822-1fc577d33dba>
 
-## MidJourney v5
-<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/9ad5de12-31b7-4c14-aa9e-95820eac2719>
-<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/d8a015e8-bbc2-4e27-ac83-bfac0b763fcd>
+## Midjourney v5.0
+<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/268ae969-d650-4c22-b813-e4978b0edf17>
 
-## MidJourney v5.2
-<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/4b231d47-a914-40c1-bc9d-a868e268c81b>
-<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/fb22fdc0-bafc-4c3b-80d9-ab9d79b4b715>
+## Midjourney v5.2
+<img width=500 src=https://github.com/piraloco/image-generators/assets/63376112/b9f248a5-968c-43a3-81a9-2fb70edc69bc>
