@@ -12,12 +12,6 @@ DALL-E 3
 
 
 
-<tr align=center> <td colspan=5> <i>
-"A silhouette of a grand piano overlooking a dusky cityscape viewed from a top-floor penthouse, rendered in the bold and vivid style of a vintage travel poster."
-</i> </td> </tr>
-
-<tr> </tr>
-
 <tr> <td>
 <img src=https://github.com/piraloco/image-generators/assets/63376112/e6350df4-254b-4f34-9d59-894b8bb70728>
 </td> <td>
@@ -33,12 +27,6 @@ DALL-E 3
 <tr> </tr>
 
 
-
-<tr align=center> <td colspan=5> <i>
-"A vibrant yellow banana-shaped couch sits in a cozy living room, its curve cradling a pile of colorful cushions.  on the wooden floor, a patterned rug adds a touch of eclectic charm, and a potted plant sits in the corner, reaching towards the sunlight filtering through the window."
-</i> </td> </tr>
-
-<tr> </tr>
 
 <tr> <td>
 <img src=https://github.com/piraloco/image-generators/assets/63376112/bd9c7282-166c-42d2-9241-dec4886d113e>
@@ -56,12 +44,6 @@ DALL-E 3
 
 
 
-<tr align=center> <td colspan=5> <i>
-"A vast landscape made entirely of various meats spreads out before the viewer.  tender, succulent hills of roast beef, chicken drumstick trees, bacon rivers, and ham boulders create a surreal, yet appetizing scene. the sky is adorned with pepperoni sun and salami clouds."
-</i> </td> </tr>
-
-<tr> </tr>
-
 <tr> <td>
 <img src=https://github.com/piraloco/image-generators/assets/63376112/32d3a9cb-c939-4367-88d8-f111ecdfd0c6>
 </td> <td>
@@ -77,12 +59,6 @@ DALL-E 3
 <tr> </tr>
 
 
-
-<tr align=center> <td colspan=5> <i>
-"A paper craft art depicting a girl giving her cat a gentle hug. Both sit amidst potted plants, with the cat purring contentedly while the girl smiles. The scene is adorned with handcrafted paper flowers and leaves."
-</i> </td> </tr>
-
-<tr> </tr>
 
 <tr> <td>
 <img src=https://github.com/piraloco/image-generators/assets/63376112/46527593-5090-4ccc-b4a4-c4fc98ad5a01>
