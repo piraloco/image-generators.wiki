@@ -78,4 +78,26 @@ DALL-E 3
 
 
 
+<tr align=center> <td colspan=5> <i>
+"A paper craft art depicting a girl giving her cat a gentle hug. Both sit amidst potted plants, with the cat purring contentedly while the girl smiles. The scene is adorned with handcrafted paper flowers and leaves."
+</i> </td> </tr>
+
+<tr> </tr>
+
+<tr> <td>
+<img src=https://github.com/piraloco/image-generators/assets/63376112/46527593-5090-4ccc-b4a4-c4fc98ad5a01>
+</td> <td>
+<img src=https://github.com/piraloco/image-generators/assets/63376112/542d74e0-9fdf-445c-94ac-7fe588ecabc8>
+</td> <td>
+
+</td> <td>
+<img src=https://github.com/piraloco/image-generators/assets/63376112/a1cfd6cb-3735-44c3-91b0-2868fbff3ab0>
+</td> <td>
+<img src=https://github.com/piraloco/image-generators/assets/63376112/c9353cd7-1fe6-488d-aaa6-2c747fff4bab>
+</td> </tr>
+
+<tr> </tr>
+
+
+
 </table>
