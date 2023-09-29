@@ -38,3 +38,24 @@
 |:-:|:-:|
 | ![photo-of-a-lychee-inspired-spherical-chair-with-a-bumpy-white-exterior-and-plush-interior-set-agai-564009327 (1)](https://github.com/piraloco/image-generators/assets/63376112/9ead9729-2239-48c1-bfb4-3166cfa6f279) | ![photo-of-a-lychee-inspired-spherical-chair-with-a-bumpy-white-exterior-and-plush-interior-set-agai-564009327](https://github.com/piraloco/image-generators/assets/63376112/44f071bc-f300-46ae-9d1b-a3a22b5cebbd) |
 
+
+# Midjourney v5
+
+| ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_0643c342-cbb4-4c89-8eaa-31f8f637fb19](https://github.com/piraloco/image-generators/assets/63376112/56ae3c7a-b8a0-4288-913c-6c14a9df3437) | ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_95338ff4-f4c7-4485-93de-4aad3a2bdc36](https://github.com/piraloco/image-generators/assets/63376112/c5d9fe7a-8ff4-409a-977f-20613f1956d1) |
+|:-:|:-:|
+| ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_6bf0ffba-3a28-4afb-bdd2-70188a5e00ad](https://github.com/piraloco/image-generators/assets/63376112/eaca8da0-123b-4e01-9fe4-55ac7fa2e2df) | ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_c9d4e580-2ab4-456e-a2f8-7f821933288e](https://github.com/piraloco/image-generators/assets/63376112/4e311d10-eecf-4ef0-8270-039c34f7fd40) |
+
+
+# Midjourney v5.2
+
+| ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_2b1e1ea3-7a3f-40f7-a000-24feabcde38c](https://github.com/piraloco/image-generators/assets/63376112/ce1a9cc6-4a3d-4dbc-a8e2-90156bc40341) | ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_c91c28a9-dc61-4606-8599-bc6715e2a00c](https://github.com/piraloco/image-generators/assets/63376112/42134529-2610-4bf2-8205-40e06aa62608) |
+|-|-|
+| ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_0643c342-cbb4-4c89-8eaa-31f8f637fb19](https://github.com/piraloco/image-generators/assets/63376112/04fb7c59-f509-4096-a100-61495d07d4f6) | ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_95338ff4-f4c7-4485-93de-4aad3a2bdc36](https://github.com/piraloco/image-generators/assets/63376112/7e0e896a-40c5-4708-a421-b46f0ad62c73) |
+
+
+# DALL-E 3
+
+| ![OIG ICA32T3pM](https://github.com/piraloco/image-generators/assets/63376112/2a30e578-4eb5-494d-8849-a5e8886464af) | ![OIG VnCR](https://github.com/piraloco/image-generators/assets/63376112/812c1b4d-e56e-40fc-9420-8caa3a9e5a33) |
+|-|-|
+| ![OIG(1)](https://github.com/piraloco/image-generators/assets/63376112/f680662c-2421-4da6-8cf5-ed4a8e7fde50) | ![OIG](https://github.com/piraloco/image-generators/assets/63376112/49822444-9f1c-4c63-ba09-bf267eb0a051) |
+
