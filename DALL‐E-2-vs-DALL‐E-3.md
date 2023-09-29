@@ -74,6 +74,20 @@ DALL-E 3
 
 <tr> </tr>
 
+<tr> <td>
+<img src=https://github.com/piraloco/image-generators/assets/63376112/46527593-5090-4ccc-b4a4-c4fc98ad5a01>
+</td> <td>
+<img src=https://github.com/piraloco/image-generators/assets/63376112/542d74e0-9fdf-445c-94ac-7fe588ecabc8>
+</td> <td>
+
+</td> <td>
+<img src=![image](https://github.com/piraloco/image-generators/assets/63376112/910a338f-a8a9-4d3d-a6d4-59bbee0e37cf)>
+</td> <td>
+<img src=![image](https://github.com/piraloco/image-generators/assets/63376112/04d42e2d-ddde-4154-9e47-8347b41f70ad)>
+</td> </tr>
+
+<tr> </tr>
+
 
 
 </table>
