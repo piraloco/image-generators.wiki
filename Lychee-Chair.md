@@ -24,3 +24,17 @@
 | ![photo-of-a-lychee-inspired-spherical-chair-with-a-bumpy-white-exterior-and-plush-interior-set-agai-730104527 (1)](https://github.com/piraloco/image-generators/assets/63376112/d851c80d-1c91-49ca-9a6d-9c34bc3acbfe) | ![photo-of-a-lychee-inspired-spherical-chair-with-a-bumpy-white-exterior-and-plush-interior-set-agai-730104527](https://github.com/piraloco/image-generators/assets/63376112/b1645b9a-0123-486d-b352-e83ae4132b52) |
 
 
+# Midjourney v4
+
+| ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_f65ec31a-6075-4d0e-96d4-21a4279ab35c](https://github.com/piraloco/image-generators/assets/63376112/246eb635-d7c0-4732-b571-1948fad7655f) | ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_eaf14637-728d-4d7c-9a05-d219551f0143](https://github.com/piraloco/image-generators/assets/63376112/4f378260-f417-4be5-b5cc-85b651c6d862) |
+|:-:|:-:|
+| ![piraloco_Photo_of_a_lychee-inspired_spherical_chair_with_a_bump_27932da1-05be-4c1d-8f1b-3f22c7c28ef8](https://github.com/piraloco/image-generators/assets/63376112/d4dfbdef-b37f-42f9-81d7-e7957e549f32) | ![photo-of-a-lychee-inspired-spherical-chair-with-a-bumpy-white-exterior-and-plush-interior-set-agai-564009327 (3)](https://github.com/piraloco/image-generators/assets/63376112/20765a36-fde2-448b-87cf-4b5772160157) |
+
+
+
+# Stable Diffusion XL
+
+| ![photo-of-a-lychee-inspired-spherical-chair-with-a-bumpy-white-exterior-and-plush-interior-set-agai-564009327 (3)](https://github.com/piraloco/image-generators/assets/63376112/d09bd137-803e-4c0e-b3b6-a8e6d50b04fc) | ![photo-of-a-lychee-inspired-spherical-chair-with-a-bumpy-white-exterior-and-plush-interior-set-agai-564009327 (2)](https://github.com/piraloco/image-generators/assets/63376112/0553dfe1-cb13-4493-b53e-9b45c7f7de9f) |
+|:-:|:-:|
+| ![photo-of-a-lychee-inspired-spherical-chair-with-a-bumpy-white-exterior-and-plush-interior-set-agai-564009327 (1)](https://github.com/piraloco/image-generators/assets/63376112/9ead9729-2239-48c1-bfb4-3166cfa6f279) | ![photo-of-a-lychee-inspired-spherical-chair-with-a-bumpy-white-exterior-and-plush-interior-set-agai-564009327](https://github.com/piraloco/image-generators/assets/63376112/44f071bc-f300-46ae-9d1b-a3a22b5cebbd) |
+
